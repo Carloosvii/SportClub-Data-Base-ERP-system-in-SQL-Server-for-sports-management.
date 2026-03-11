@@ -27,4 +27,4 @@ Aquí puedes ver el Modelo Relacional:
 ![Modelo Relacional](./6Equipo-ClubDeportivo%20(1).jpeg)
 
 ---
-**Proyecto Final - Ingeniería de Bases de Datos**
+**Proyecto Final - Bases de Datos**
