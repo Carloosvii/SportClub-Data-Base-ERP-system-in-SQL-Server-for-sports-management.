@@ -23,7 +23,8 @@ Este proyecto presenta el diseño y la implementación de una base de datos inte
 
 ## Diseño de la Base de Datos
 Aquí puedes ver el Modelo Relacional:
-![Modelo Relacional](./6Equipo-ClubDeportivo(1).jpeg)
+
+![Modelo Relacional](./6Equipo-ClubDeportivo%20(1).jpeg)
 
 ---
 **Proyecto Final - Ingeniería de Bases de Datos**
